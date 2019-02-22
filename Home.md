@@ -10,6 +10,7 @@
 - Forex.com (https://forex-python.readthedocs.io/en/latest/usage.html#currency-rates)
  - IexCloud.com (https://iexcloud.io/console)
 - а також вже готового ресурсу розміщеного в WWW за посиланням: https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=MSFT&apikey=demo (Дані по Miscrosoft та, ймовірно будь-якої компанії залежно від запиту, щодня)
+
 Отже, оскільки є джерела вільного доступу для потрібної інформації, виникають наступні проблеми, на які варто звернути увагу та вирішити по ходу виконання курсової роботи, а саме:
 - здійснення запитів по задану інформацію;
 - адекватна та якісна обробка отриманних даних;
