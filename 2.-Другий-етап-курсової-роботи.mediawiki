@@ -21,7 +21,7 @@
 * програма повинна працювати, не порушуючи всіх можливих прав та законів
 ===Дані, які буде отримувати програма===
 *спершу програма обробляє каталог компаній, щоб визначити, з якого файлу шукати назву компанії (отримується файл типу csv, в якому зібрані всі компанії, що котируються на біржі NASDAQ). Приклад вмісту такого файлу:
-Symbol","Name","LastSale","MarketCap","ADR TSO","IPOyear","Sector","Industry","Summary Quote",
+    Symbol","Name","LastSale","MarketCap","ADR TSO","IPOyear","Sector","Industry","Summary Quote",
 "YI","111, Inc.","8.19","65393505.45","7984555","2018","Health Care","Medical/Nursing Services","https://www.nasdaq.com/symbol/yi",
 "PIH","1347 Property Insurance Holdings, Inc.","5.73","34336635.36","n/a","2014","Finance","Property-Casualty Insurers","https://www.nasdaq.com/symbol/pih",
 "PIHPP","1347 Property Insurance Holdings, Inc.","24.2939","0","n/a","n/a","Finance","Property-Casualty Insurers","https://www.nasdaq.com/symbol/pihpp",
